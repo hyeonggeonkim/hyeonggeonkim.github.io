@@ -13,8 +13,10 @@ and develop algorithms to measure and correct optical aberrations. I developed a
   &nbsp;&nbsp;
   <a href="https://github.com/hyeonggeonkim"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" width="24" height="24" alt="GitHub" title="GitHub"></a>
   &nbsp;&nbsp;
-  <a href="https://scholar.google.com/citations?user=pzHeV64AAAAJ&amp;hl=en"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@13.0.0/icons/googlescholar.svg" width="24" height="24" alt="Google Scholar" title="Google Scholar"></a>
-  &nbsp;&nbsp;
+<a href="https://scholar.google.com/citations?user=pzHeV64AAAAJ&amp;hl=en">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Google_Scholar_logo.svg"
+       width="24" height="24" alt="Google Scholar" title="Google Scholar">
+</a>  &nbsp;&nbsp;
   <a href="./Resume_Ed.pdf">CV (PDF)</a>
 </p>
 
