@@ -1,16 +1,9 @@
 ---
+layout: default
 title: Research
 ---
 
-<style>
-.markdown-body > h1:first-child:has(> a[href="/"]) {
-  display: none;
-}
-</style>
-
 # Research
-
-[Bio](/) · [Research](/Research.html) · [Projects](/Projects.html) · [Experience](/Experience.html)
 
 [Ongoing Project](#ongoing-project) · [Publications](#publications) · [Conference Presentations](#conference-presentations)
 
@@ -19,6 +12,11 @@ title: Research
 ### High-speed confocal FACED microscopy for voltage imaging
 
 I’m building a confocal fluorescence microscope for kilohertz-frame-rate voltage imaging. A free-space angular-chirp-enhanced delay (FACED) module generates a line of excitation spots that reach the sample at different times. A galvanometer scans the second axis, and a digital micromirror device serves as a programmable confocal slit to reject out-of-focus fluorescence.
+
+<figure style="margin: 1.5rem auto; max-width: 680px;">
+  <a href="./confocalFACED_Ed_modified.webp"><img src="./confocalFACED_Ed_modified.webp" width="680" style="background: white;" alt="Confocal FACED microscope schematic showing the optical delay module, scanning optics, objective and descanned fluorescence path"></a>
+  <figcaption>Optical layout of the confocal FACED microscope. Select the schematic to view it at full resolution.</figcaption>
+</figure>
 
 I modeled the excitation and detection paths in Zemax, designed the mechanical layout in Autodesk Inventor, and implemented microscope control in LabVIEW. To check the scanner geometry, I compared a non-sequential Zemax ray trace with an independent MATLAB model. Both predicted a focal spacing of 0.76 µm at the sample.
 
@@ -49,11 +47,11 @@ I modeled the excitation and detection paths in Zemax, designed the mechanical l
 
 ## Conference Presentations
 
-- **2026 · Oral presentation**  
+- **2026 · Oral presentation** · [Watch presentation on SPIE](https://doi.org/10.1117/12.3081868)  
   *Multiplexed aberration measurement for widefield fluorescence microscopy.*  
   **H. Kim**, I. Kang, R. Natan, and N. Ji. SPIE Photonics West, San Francisco, CA.
 
-- **2025 · Oral presentation**  
+- **2025 · Oral presentation** · [Watch presentation on SPIE](https://doi.org/10.1117/12.3039366)  
   *Modal focal adaptive optics for Bessel-focus two-photon fluorescence microscopy.*  
   **H. Kim**, R. Natan, W. Chen, A. M. Winans, J. L. Fan, E. Isacoff, and N. Ji. SPIE Photonics West, San Francisco, CA.
 
