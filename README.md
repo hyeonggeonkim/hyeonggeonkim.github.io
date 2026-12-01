@@ -1,6 +1,7 @@
-# Ed (Hyeonggeon) Kim
-
-[Bio](/) · [Research](/Research.html) · [Projects](/Projects.html) · [Experience](/Experience.html)
+---
+layout: default
+title: Bio
+---
 
 **Optical Systems & Computational Imaging**
 
