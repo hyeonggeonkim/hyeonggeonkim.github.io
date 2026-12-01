@@ -7,7 +7,7 @@ title: Bio
 
 I’m a PhD candidate in Applied Science & Technology at UC Berkeley,
 where I work in Prof. Na Ji’s lab. I design and build optical microscopes
-and develop algorithms to measure and correct optical aberrations. I developed adaptive optics systems for widefield and two-photon microscopy and am now building a high-speed confocal microscope that uses a FACED scanning module for voltage imaging.
+and develop algorithms to measure and correct optical aberrations. I developed adaptive optics systems for widefield and two-photon microscopy and am now building a high-speed confocal microscope that uses a FACED scanning module for voltage imaging. During my internship at KLA, I designed and built a benchtop system to measure the spatial coherence of broadband illumination for optical inspection.
 
 <p>
   <a href="https://www.linkedin.com/in/hyeonggeon-kim/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="24" height="24" alt="LinkedIn" title="LinkedIn"></a>
@@ -20,6 +20,8 @@ and develop algorithms to measure and correct optical aberrations. I developed a
 </a>  
   &nbsp;&nbsp;
   <a href="./Resume_Ed.pdf">CV (PDF)</a>
+  &nbsp;&nbsp;
+  <a href="mailto:hyeonggeon_kim@berkeley.edu">hyeonggeon_kim@berkeley.edu</a>
 </p>
 
 ## Education
