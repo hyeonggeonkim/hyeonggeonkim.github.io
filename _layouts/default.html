@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: "Bio" | escape }} | Ed (Hyeonggeon) Kim</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <style>
+    body { margin: 0; }
+
+    .site-header, main.markdown-body {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .site-name {
+      color: #20242a;
+      font: bold 1.8rem Georgia, serif;
+    }
+
+    .site-header nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .site-header a { text-decoration: none; }
+    .site-header a:hover,
+    .site-header a:focus-visible { text-decoration: underline; }
+
+    main img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="/">Ed (Hyeonggeon) Kim</a>
+    <nav aria-label="Main navigation">
+      <a href="/">Bio</a>
+      <a href="/Research.html">Research</a>
+      <a href="/Projects.html">Projects</a>
+      <a href="/Experience.html">Experience</a>
+    </nav>
+  </header>
+
+  <main class="markdown-body">
+    {{ content }}
+  </main>
+</body>
+</html>
