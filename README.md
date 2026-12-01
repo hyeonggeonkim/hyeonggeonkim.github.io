@@ -8,7 +8,15 @@ I’m a PhD candidate in Applied Science & Technology at UC Berkeley,
 where I work in Prof. Na Ji’s lab. I design and build optical microscopes
 and develop algorithms to measure and correct optical aberrations. I developed adaptive optics systems for widefield and two-photon microscopy and am now building a high-speed confocal microscope that uses a FACED scanning module for voltage imaging.
 
-[LinkedIn](https://www.linkedin.com/in/hyeonggeon-kim/) · [CV (PDF)](./Resume_Ed.pdf) · [GitHub](https://github.com/hyeonggeonkim) · [Google Scholar](https://scholar.google.com/citations?user=pzHeV64AAAAJ&hl=en)
+<p>
+  <a href="https://www.linkedin.com/in/hyeonggeon-kim/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" width="24" height="24" alt="LinkedIn" title="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/hyeonggeonkim"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" width="24" height="24" alt="GitHub" title="GitHub"></a>
+  &nbsp;&nbsp;
+  <a href="https://scholar.google.com/citations?user=pzHeV64AAAAJ&amp;hl=en"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons@13.0.0/icons/googlescholar.svg" width="24" height="24" alt="Google Scholar" title="Google Scholar"></a>
+  &nbsp;&nbsp;
+  <a href="./Resume_Ed.pdf">CV (PDF)</a>
+</p>
 
 ## Education
 
