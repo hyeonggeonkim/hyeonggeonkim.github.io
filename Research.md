@@ -3,22 +3,21 @@ layout: default
 title: Research
 ---
 
-# Research
-
 [Ongoing Project](#ongoing-project) · [Publications](#publications) · [Conference Presentations](#conference-presentations)
 
 ## Ongoing Project
 
 ### High-speed confocal FACED microscopy for voltage imaging
 
-I’m building a confocal fluorescence microscope for kilohertz-frame-rate voltage imaging. A free-space angular-chirp-enhanced delay (FACED) module generates a line of excitation spots that reach the sample at different times. A galvanometer scans the second axis, and a digital micromirror device serves as a programmable confocal slit to reject out-of-focus fluorescence.
-
-<figure style="margin: 1.5rem auto; max-width: 680px;">
-  <a href="./confocalFACED_Ed_modified.webp"><img src="./confocalFACED_Ed_modified.webp" width="680" style="background: white;" alt="Confocal FACED microscope schematic showing the optical delay module, scanning optics, objective and descanned fluorescence path"></a>
-  <figcaption>Optical layout of the confocal FACED microscope. Select the schematic to view it at full resolution.</figcaption>
-</figure>
-
-I modeled the excitation and detection paths in Zemax, designed the mechanical layout in Autodesk Inventor, and implemented microscope control in LabVIEW. To check the scanner geometry, I compared a non-sequential Zemax ray trace with an independent MATLAB model. Both predicted a focal spacing of 0.76 µm at the sample.
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.25rem;">
+  <a href="./confocalFACED_Ed_modified.webp" style="flex: 0 1 200px;">
+    <img src="./confocalFACED_Ed_modified.webp" width="200" style="display: block; background: white;" alt="Confocal FACED optical layout; select to view at full resolution">
+  </a>
+  <div style="flex: 1 1 320px; min-width: 0;">
+    <p>I’m building a confocal fluorescence microscope for kilohertz-frame-rate voltage imaging. A free-space angular-chirp-enhanced delay (FACED) module generates a line of excitation spots that reach the sample at different times. A galvanometer scans the second axis, and a digital micromirror device serves as a programmable confocal slit to reject out-of-focus fluorescence.</p>
+    <p>I modeled the excitation and detection paths in Zemax, designed the mechanical layout in Autodesk Inventor, and implemented microscope control in LabVIEW.</p>
+  </div>
+</div>
 
 ## Publications
 
