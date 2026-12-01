@@ -16,7 +16,8 @@ and develop algorithms to measure and correct optical aberrations. I developed a
 <a href="https://scholar.google.com/citations?user=pzHeV64AAAAJ&amp;hl=en">
   <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Google_Scholar_logo.svg"
        width="24" height="24" alt="Google Scholar" title="Google Scholar">
-</a>  &nbsp;&nbsp;
+</a>  
+  &nbsp;&nbsp;
   <a href="./Resume_Ed.pdf">CV (PDF)</a>
 </p>
 
