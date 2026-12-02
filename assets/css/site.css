@@ -869,6 +869,7 @@ html:not(.js) .tabs { display: none; }   /* the filter needs JavaScript; without
 
 /* ---------- Research filter (wide layout only; phones always show every section) ---------- */
 @media (min-width: 760px) {
+  .research[data-show="side-projects"] > :not([data-section="side-projects"]),
   .research[data-show="ongoing"] > :not([data-section="ongoing"]),
   .research[data-show="labs"] > :not([data-section="labs"]),
   .research[data-show="publications"] > :not([data-section="publications"]),

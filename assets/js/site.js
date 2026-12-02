@@ -116,6 +116,7 @@
           else tab.removeAttribute('aria-current');
         });
       };
+      if (location.hash === "#side-projects") setFilter("side-projects");
       tabs.forEach(function (tab) {
         tab.addEventListener('click', function (event) {
           event.preventDefault();
