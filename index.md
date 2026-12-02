@@ -28,7 +28,7 @@ and develop algorithms to measure and correct optical aberrations. I developed a
 
 **University of California, Berkeley**
 
-- Ph.D. Candidate in Applied Science & Technology, expected Fall 2027  
+- Ph.D. Candidate in Applied Science & Technology  
   Advisor: Prof. Na Ji
 - M.S. in Applied Science & Technology, August 2025
 
