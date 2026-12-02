@@ -1,0 +1,3 @@
+# Local tooling and macOS clutter that must never be published
+.claude/
+.DS_Store

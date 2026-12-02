@@ -1,0 +1,25 @@
+# This site is plain, hand-written HTML. GitHub Pages can publish it exactly as it is;
+# nothing here needs to be built.
+#
+# This file is only a safety net. If GitHub Pages runs its Jekyll build (it does whenever
+# the hidden .nojekyll file is not in the repository) and the Markdown pages of the previous
+# version of the site are still there, the first six entries below make Jekyll ignore them,
+# so they can never replace index.html, Experience.html, Research.html, Awards.html or
+# Projects.html, and the stray lower-case research.md cannot turn into an empty page.
+# The remaining entries are simply Jekyll's and GitHub Pages' usual defaults, repeated
+# because a custom list replaces them.
+exclude:
+  - index.md
+  - Experience.md
+  - Research.md
+  - research.md
+  - Awards.md
+  - Projects.md
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/

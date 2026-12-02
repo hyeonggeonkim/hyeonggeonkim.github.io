@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en" class="has-tabs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no, date=no, address=no">
+<meta name="theme-color" content="#ffffff">
+<title>Research | Ed (Hyeonggeon) Kim</title>
+<meta name="description" content="Research by Ed (Hyeonggeon) Kim: high-speed confocal FACED microscopy, adaptive optics, publications and conference presentations.">
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js"></script>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header and navigation: the same block is repeated in all six pages (index, Experience, Education,
+       Research, Awards, Skills). Change it in every file; only aria-current="page" moves. -->
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="site-header__brand"><h1 class="site-title"><a href="index.html">Ed (Hyeonggeon) Kim</a></h1></div>
+      <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="site-menu"><span>Menu</span><span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span></button>
+      <div class="site-menu" id="site-menu">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="Experience.html">Experience</a>
+          <a href="Education.html">Education</a>
+          <a href="Research.html" aria-current="page">Research</a>
+          <a href="Awards.html">Awards</a>
+          <a href="Skills.html">Skills</a>
+          <a href="Resume_Ed.pdf" target="_blank" rel="noopener">Resume</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <h2 class="page-title page-title--tight">Research</h2>
+
+    <div class="tabs">
+      <nav class="tabs__list" aria-label="Filter research by type">
+        <a class="tab is-active" href="Research.html" data-filter="all" aria-current="true"><span>All</span><span class="tab__count">14</span></a>
+        <a class="tab" href="#ongoing-project" data-filter="ongoing"><span>Ongoing Project</span><span class="tab__count">1</span></a>
+        <a class="tab" href="#research-experience" data-filter="labs"><span>Research Experience</span><span class="tab__count">3</span></a>
+        <a class="tab" href="#publications" data-filter="publications"><span>Publications</span><span class="tab__count">6</span></a>
+        <a class="tab" href="#conference-presentations" data-filter="conference"><span>Conference Presentations</span><span class="tab__count">4</span></a>
+      </nav>
+    </div>
+
+    <div class="research" data-show="all">
+      <section class="block" id="ongoing-project" data-section="ongoing">
+        <h3 class="block__title block__title--balance">Ongoing Project</h3>
+        <div class="block__body">
+          <article class="ongoing">
+            <div class="ongoing__inner">
+              <div class="ongoing__body">
+                <h4 class="ongoing__title">High-speed confocal FACED microscopy for voltage imaging</h4>
+                <p>I’m building a confocal fluorescence microscope for kilohertz-frame-rate voltage imaging. A free-space angular-chirp-enhanced delay (FACED) module generates a line of excitation spots that reach the sample at different times. A galvanometer scans the second axis, and a digital micromirror device serves as a programmable confocal slit to reject out-of-focus fluorescence.</p>
+                <p>I modeled the excitation and detection paths in Zemax, designed the mechanical layout in Autodesk Inventor, and implemented microscope control in LabVIEW.</p>
+              </div>
+              <!-- This figure has four files: faced-setup.png, the sharper faced-setup-2x.png / faced-setup-3x.png for
+                   high-resolution screens, and faced-setup-large.png, which opens when the figure is clicked.
+                   Replace all four together (or delete the srcset attribute and point the link at your new file). -->
+              <div class="figure"><a class="figure__link" href="assets/img/faced-setup-large.png" target="_blank" rel="noopener" aria-label="Confocal FACED microscope optical layout: open a larger version"><img src="assets/img/faced-setup.png" srcset="assets/img/faced-setup-2x.png 2x, assets/img/faced-setup-3x.png 3x" width="250" height="175" alt="Confocal FACED microscope optical layout"></a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" id="research-experience" data-section="labs">
+        <h3 class="block__title block__title--balance">Research Experience</h3>
+        <div class="block__body">
+          <div class="stack">
+            <article class="entry">
+              <div class="entry__head">
+                <h4 class="entry__title">Optical Physics for Biological (Brain) Imaging Lab</h4>
+                <div class="entry__date">Aug 2022 – Present</div>
+              </div>
+              <div class="entry__role"><strong>Graduate Student Researcher</strong> <span>· UC Berkeley · Prof. Na Ji</span></div>
+              <ul class="entry__list entry__list--spaced">
+                <li>Designed and built a kHz-frame-rate confocal microscope for voltage imaging using a high-speed free-space angular-chirp-enhanced delay (FACED) scanning module; performed optical modeling in Zemax and system control in LabVIEW.</li>
+                <li>Engineered adaptive optics (AO) systems for widefield microscopy with a kHz deformable mirror, enabling massively parallel aberration measurement (&gt;125 regions) across the full field of view (FOV); integrated structured illumination to improve measurement accuracy (up to 4×) for laterally and axially extended objects for brain imaging.</li>
+                <li>Developed a physics-informed Neural Radiance Fields (NeRF) and 3D Gaussian splatting approach for two-photon microscopy to enable simultaneous aberration measurement and structure estimation; integrated and automated calibration on commercial microscope platforms.</li>
+                <li>Engineered AO systems for high-speed two-photon microscopy, specifically optimized for spatial light modulator (SLM)-based Bessel-focus excitation; achieved performance comparable to systems that are twice as complex and higher cost, while remaining optically efficient and cost-effective.</li>
+              </ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h4 class="entry__title">Optical Imaging &amp; Light Manipulation Lab</h4>
+                <div class="entry__date">Oct 2020 – Apr 2022</div>
+              </div>
+              <div class="entry__role"><strong>Undergraduate Student Researcher</strong> <span>· KAIST, South Korea · Prof. Mooseok Jang</span></div>
+              <ul class="entry__list entry__list--spaced">
+                <li>Prototyped SLM-based optical imaging systems to enable imaging through scattering media; developed deep-learning–based phase-retrieval algorithms.</li>
+                <li>Created a noninvasive quantitative phase imaging method through scattering media by leveraging the Fourier shower-curtain effect with an untrained neural network, validated performance against off-axis digital holography as ground truth.</li>
+              </ul>
+            </article>
+            <article class="entry">
+              <div class="entry__head">
+                <h4 class="entry__title">Lin Lab, Wellman Center for Photomedicine</h4>
+                <div class="entry__date">Jun – Aug 2021</div>
+              </div>
+              <div class="entry__role"><strong>Summer Intern</strong> <span>· MGH (remote) · Prof. Charles Lin</span></div>
+              <ul class="entry__list entry__list--spaced">
+                <li>Programmed MATLAB and PyTorch tools to simulate optical aberrations and developed a physics-guided blind-deconvolution algorithm using Zernike modes and untrained neural networks.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="publications" data-section="publications">
+        <h3 class="block__title block__title--balance">Publications</h3>
+        <div class="block__body">
+          <div class="stack">
+            <article class="pub" id="neat">
+              <div class="pub__top">
+                <div class="pub__venue">Nature Methods</div>
+                <div class="pub__year">2026</div>
+              </div>
+              <h4 class="pub__title"><a href="https://doi.org/10.1038/s41592-026-03053-6" target="_blank" rel="noopener">Adaptive optical correction for in vivo two-photon fluorescence microscopy with neural fields</a></h4>
+              <p class="pub__note"><strong>My contribution:</strong> I co-designed and performed the two-photon imaging experiments with Iksung Kang to evaluate NeAT’s aberration correction in biological samples.</p>
+              <div class="pub__foot">
+                <p class="pub__cite">I. Kang, <strong class="me">H. Kim</strong>, R. Natan, Q. Zhang, S. X. Yu, and N. Ji. <em>Nature Methods</em> <strong>23</strong>, 1037–1046 (2026).</p>
+                <div class="pub__links"><a href="https://zenodo.org/records/18227515" target="_blank" rel="noopener">Code →</a><a href="https://doi.org/10.1038/s41592-026-03053-6" target="_blank" rel="noopener">Read the paper →</a></div>
+              </div>
+            </article>
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Optica</div>
+                <div class="pub__year">2026</div>
+              </div>
+              <h4 class="pub__title"><a href="https://doi.org/10.1364/OPTICA.593328" target="_blank" rel="noopener">Single-shot imaging of phase objects fully enclosed by dynamic scattering layers</a></h4>
+              <div class="pub__foot">
+                <p class="pub__cite">Y. Kim, G. Song, <strong class="me">H. Kim</strong>, C. Lee, and M. Jang. <em>Optica</em> <strong>13</strong>, 1245–1253 (2026).</p>
+                <div class="pub__links"><a href="https://doi.org/10.1364/OPTICA.593328" target="_blank" rel="noopener">Read the paper →</a></div>
+              </div>
+            </article>
+            <article class="pub" id="pfam">
+              <div class="pub__top">
+                <div class="pub__venue">bioRxiv preprint</div>
+                <div class="pub__year">2025</div>
+              </div>
+              <h4 class="pub__title"><a href="https://doi.org/10.1101/2025.10.11.681535" target="_blank" rel="noopener">Parallel frequency-multiplexed aberration measurement for widefield fluorescence microscopy</a></h4>
+              <p class="pub__note"><strong>My contribution:</strong> I developed the optical system and analysis for measuring aberrations across the field of view in parallel, then integrated structured illumination to extend the method to fluorescent tissue.</p>
+              <div class="pub__foot">
+                <p class="pub__cite"><strong class="me">H. Kim</strong>, I. Kang, R. Natan, and N. Ji. <em>bioRxiv</em> preprint (2025). Under review at <em>Science Advances</em>.</p>
+                <div class="pub__links"><a href="https://github.com/hyeonggeonkim/PFAM" target="_blank" rel="noopener">Code →</a><a href="https://doi.org/10.1101/2025.10.11.681535" target="_blank" rel="noopener">Read the paper →</a></div>
+              </div>
+            </article>
+            <article class="pub" id="bessel">
+              <div class="pub__top">
+                <div class="pub__venue">Optics Express</div>
+                <div class="pub__year">2025</div>
+              </div>
+              <h4 class="pub__title"><a href="https://doi.org/10.1364/OE.541033" target="_blank" rel="noopener">Modal focal adaptive optics for Bessel-focus two-photon fluorescence microscopy</a></h4>
+              <p class="pub__note"><strong>My contribution:</strong> I developed and tested a modal correction method that uses a spatial light modulator to apply annular Zernike modes matched to Bessel-focus excitation.</p>
+              <div class="pub__foot">
+                <p class="pub__cite"><strong class="me">H. Kim</strong>, R. Natan, W. Chen, A. M. Winans, J. L. Fan, E. Isacoff, and N. Ji. <em>Optics Express</em> <strong>33</strong>, 680–693 (2025).</p>
+                <div class="pub__links"><a href="https://doi.org/10.1364/OE.541033" target="_blank" rel="noopener">Read the paper →</a></div>
+              </div>
+            </article>
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Nature Machine Intelligence</div>
+                <div class="pub__year">2023</div>
+              </div>
+              <h4 class="pub__title"><a href="https://doi.org/10.1038/s42256-022-00584-3" target="_blank" rel="noopener">Deep learning based on parameterized physical forward model for adaptive holographic imaging with unpaired data</a></h4>
+              <div class="pub__foot">
+                <p class="pub__cite">C. Lee, G. Song, <strong class="me">H. Kim</strong>, J. C. Ye, and M. Jang. <em>Nature Machine Intelligence</em> <strong>5</strong>, 35–45 (2023).</p>
+                <div class="pub__links"><a href="https://doi.org/10.1038/s42256-022-00584-3" target="_blank" rel="noopener">Read the paper →</a></div>
+              </div>
+            </article>
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Journal of the Korean Physical Society</div>
+                <div class="pub__year">2022</div>
+              </div>
+              <h4 class="pub__title"><a href="https://doi.org/10.1007/s40042-022-00412-2" target="_blank" rel="noopener">Deep learning for lensless imaging</a></h4>
+              <div class="pub__foot">
+                <p class="pub__cite"><strong class="me">H. Kim</strong>, G. Song, J. You, C. Lee, and M. Jang. <em>Journal of the Korean Physical Society</em> <strong>81</strong>, 570–579 (2022). Review article.</p>
+                <div class="pub__links"><a href="https://doi.org/10.1007/s40042-022-00412-2" target="_blank" rel="noopener">Read the paper →</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="scholar-cta"><a class="btn-scholar" href="https://scholar.google.com/citations?user=pzHeV64AAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="btn-scholar__icon"><img src="assets/img/icon-scholar.png" alt=""></span><span>View Google Scholar →</span></a></div>
+        </div>
+      </section>
+
+      <section class="block block--last" id="conference-presentations" data-section="conference">
+        <h3 class="block__title block__title--balance">Conference Presentations</h3>
+        <div class="block__body">
+          <div class="stack">
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Oral presentation</div>
+                <div class="pub__year">2026</div>
+              </div>
+              <h4 class="pub__title">Multiplexed aberration measurement for widefield fluorescence microscopy.</h4>
+              <div class="pub__foot">
+                <p class="pub__cite"><strong class="me">H. Kim</strong>, I. Kang, R. Natan, and N. Ji. SPIE Photonics West, San Francisco, CA.</p>
+                <div class="pub__links"><a href="https://doi.org/10.1117/12.3081868" target="_blank" rel="noopener">Watch presentation on SPIE →</a></div>
+              </div>
+            </article>
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Oral presentation</div>
+                <div class="pub__year">2025</div>
+              </div>
+              <h4 class="pub__title">Modal focal adaptive optics for Bessel-focus two-photon fluorescence microscopy.</h4>
+              <div class="pub__foot">
+                <p class="pub__cite"><strong class="me">H. Kim</strong>, R. Natan, W. Chen, A. M. Winans, J. L. Fan, E. Isacoff, and N. Ji. SPIE Photonics West, San Francisco, CA.</p>
+                <div class="pub__links"><a href="https://doi.org/10.1117/12.3039366" target="_blank" rel="noopener">Watch presentation on SPIE →</a></div>
+              </div>
+            </article>
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Poster, co-author</div>
+                <div class="pub__year">2024</div>
+              </div>
+              <h4 class="pub__title">Volumetric imaging of synaptic glutamate signaling with Bessel-droplet two-photon fluorescence microscopy.</h4>
+              <p class="pub__cite pub__cite--solo">W. Chen, Q. Zhang, X. Ge, R. Natan, J. L. Fan, <strong class="me">H. Kim</strong>, M. Scanziani, and N. Ji. US–Japan Synaptic Plasticity meeting, Pacific Grove, CA.</p>
+            </article>
+            <article class="pub">
+              <div class="pub__top">
+                <div class="pub__venue">Oral presentation</div>
+                <div class="pub__year">2021</div>
+              </div>
+              <h4 class="pub__title">Non-invasive single-shot phase imaging through dynamic turbid media with an untrained neural network.</h4>
+              <p class="pub__cite pub__cite--solo"><strong class="me">H. Kim</strong>, G. Song, and M. Jang. SPIE Advanced Biophotonics Conference, Busan, South Korea.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer: the same block is repeated in all six pages. -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div><span class="site-footer__name">Ed (Hyeonggeon) Kim</span></div>
+      <div class="site-footer__links">
+        <a href="mailto:hyeonggeon_kim@berkeley.edu">hyeonggeon_kim@berkeley.edu</a>
+        <a href="https://www.linkedin.com/in/hyeonggeon-kim-a91905208/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/hyeonggeonkim" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=pzHeV64AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="Resume_Ed.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
